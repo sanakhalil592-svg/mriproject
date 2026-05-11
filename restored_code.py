@@ -1,0 +1,2 @@
+"from __future__ import annotations\nimport os\nimport sys\n\n# Force software rendering for older OpenGL drivers\nos.environ[\"QT_OPENGL\"] = \"software\"\nos.environ[\"LIBGL_ALWAYS_SOFTWARE\"] = \"1\"\n\nimport subprocess\nimport threading\nfrom collecti
+<truncated 24567 bytes>
