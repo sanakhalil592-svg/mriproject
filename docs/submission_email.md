@@ -5,7 +5,7 @@ Dear Dr. Ha,
 I hope you are doing well.
 
 I have completed the technical assessment for the MRI Viewer project. You can find the code and all relevant documentation in my GitHub repository here:
-https://github.com/sanakhalil592-svg/MRI-Image-Analysis
+https://github.com/sanakhalil592-svg/mriproject
 
 Key Implementations:
 
